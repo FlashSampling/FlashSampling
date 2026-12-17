@@ -779,6 +779,13 @@ def get_sampler(provider: str, weights: torch.Tensor) -> Sampler:
             from .tl_fused_mm_topk import fused_mm_topk_and_sample
 
             return SimpleSampler(fused_mm_topk_and_sample)
+        case S.fused_groupmax_topk:
+            from .tl_fused_mm_groupmax_topk import groupmax_topk_and_sample
+
+            # The benchmark harness also passes tp and seed, which this path does not take.
+            return SimpleSampler(
+                lambda tp=None, seed=None, **kwargs: groupmax_topk_and_sample(**kwargs)
+            )
         case S.flashinfer_top_k_top_p_sampling_from_logits:
             return SimpleSampler(
                 lambda **kwargs: flashinfer_top_k_top_p_sampling_from_logits(
