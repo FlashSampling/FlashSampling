@@ -1,5 +1,6 @@
 # FlashSampling
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-blue)](https://arxiv.org/abs/2603.15854)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.15854-b31b1b.svg)](https://arxiv.org/abs/2603.15854)
 [![Website](https://img.shields.io/badge/Project-Website-blue)](https://flashsampling.github.io/FlashSampling)
 [![License](https://img.shields.io/badge/License-Apache_2.0-yellow.svg)](LICENSE)
@@ -13,6 +14,7 @@ In end-to-end vLLM decoding, it reduces time per output token by up to 10% on th
 
 **Authors**: [Tomas Ruiz](https://tomasruizt.github.io/about.html)\*, Zhen Qin\*, [Yifan Zhang](https://yfz.ai)†, Xuyang Shen, Yiran Zhong, Mengdi Wang†  
 **Affiliations**: LMU Munich, Princeton University, FlashSampling  
+**Venue**: ICLR 2027  
 **Date**: February 28, 2026 (revised May 6, 2026)
 
 \* Equal contribution. † Corresponding authors.
@@ -74,11 +76,11 @@ The vLLM integration is on the `feature/fmms-sampler` branch of [tomasruizt/vllm
 ## Citation
 
 ```bibtex
-@article{ruiz2026flashsampling,
+@inproceedings{ruiz2026flashsampling,
   title={FlashSampling: Fast and Memory-Efficient Exact Sampling},
   author = {Ruiz, Tomas and Qin, Zhen and Zhang, Yifan and Shen, Xuyang and Zhong, Yiran and Wang, Mengdi},
-  journal={arXiv preprint arXiv:2603.15854},
-  year={2026}
+  booktitle={International Conference on Learning Representations},
+  year={2027}
 }
 ```
 
