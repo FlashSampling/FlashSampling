@@ -30,6 +30,7 @@ Development notes and lessons learned while building this project.
 
 - Keep author markers in `README.md` and `index.html` in sync with the paper. Leave them out of BibTeX and citation metadata.
 - Both pages link to the ICLR camera-ready paper at `FlashSampling.pdf` in the repository root. After deployment, compare the GitHub Pages download with the committed PDF.
+- The project page plays `FlashSampling-en.mp4`. GitHub strips HTML video tags from the README, so keep its linked animation in `imgs/FlashSampling-preview.webp` and the reduced-motion poster in `FlashSampling-en.webp` in sync with the MP4.
 - Single author project. Never use "we". Prefer "I" + active voice, but use passive voice when it sounds more natural.
 - One sentence per line in prose sections, to make git diffs cleaner.
 - Don't write `torch.compile`-d or `torch.compiled` — say "torch compiled".

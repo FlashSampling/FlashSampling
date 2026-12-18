@@ -21,6 +21,15 @@ In end-to-end vLLM decoding, it reduces time per output token by up to 10% on th
 
 [[Paper](FlashSampling.pdf)] [[arXiv](https://arxiv.org/abs/2603.15854)] [[Webpage](https://flashsampling.github.io/FlashSampling)] [[Hugging Face](https://huggingface.co/papers/2603.15854)] [[Reproduction Guide](REPRODUCTION.md)]
 
+**[Watch FlashSampling in 60 seconds](https://flashsampling.github.io/FlashSampling/#video)** · [MP4 with sound](https://flashsampling.github.io/FlashSampling/FlashSampling-en.mp4)
+
+<a href="https://flashsampling.github.io/FlashSampling/FlashSampling-en.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="FlashSampling-en.webp">
+    <img src="imgs/FlashSampling-preview.webp" alt="Watch how FlashSampling selects one token from three vocabulary tiles" width="768">
+  </picture>
+</a>
+
 ![Multinomial sampling vs. FlashSampling](FlashSampling.png)
 
 Conventional multinomial sampling (top) materializes the full $[B,V]$ logits tensor in HBM between the matmul and the sampler.

@@ -211,6 +211,8 @@
     .content .title.is-5,.title.is-5,.content h4{font-family:inherit;font-weight:600;letter-spacing:-.01em}
     .content a{font-weight:400}
     .content img{border-radius:10px}
+    #video{scroll-margin-top:2rem}
+    #video video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
     .content pre,pre,code{font-family:var(--mono)}
     .content pre,pre{border-radius:10px;font-size:.84rem}
     .content p.has-text-centered:has(> .button){text-align:left!important}
@@ -244,6 +246,7 @@
       </div>
       <div id="navbarMenu" class="navbar-menu">
         <div class="navbar-end">
+          <a href="#video" class="navbar-item">Video</a>
           <a href="#abstract" class="navbar-item">Abstract</a>
           <a href="#method" class="navbar-item">How It Works</a>
           <a href="#results" class="navbar-item">Results</a>
@@ -269,6 +272,7 @@
         <div class="affiliations">ICLR 2027 &nbsp;&middot;&nbsp; February 28, 2026 &nbsp;&middot;&nbsp; Revised May 6, 2026 &nbsp;&middot;&nbsp; arXiv:2603.15854</div>
         <div class="project-links">
           <a href="FlashSampling.pdf" target="_blank" rel="noopener" aria-label="Paper PDF"><i class="fas fa-file-pdf"></i></a>
+          <a href="#video" aria-label="Video (60s)"><i class="fas fa-play"></i></a>
           <a href="https://arxiv.org/abs/2603.15854" target="_blank" rel="noopener" aria-label="arXiv"><i class="fas fa-graduation-cap"></i></a>
           <a href="https://github.com/FlashSampling/FlashSampling" target="_blank" rel="noopener" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
           <a href="https://huggingface.co/papers/2603.15854" target="_blank" rel="noopener" aria-label="Hugging Face">🤗</a>
@@ -285,6 +289,16 @@
   </header>
 
   <main>
+    <section id="video" class="section content-section">
+      <div class="container">
+        <h2 class="section-title" id="video-title">FlashSampling in 60 seconds</h2>
+        <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="video-title"
+               poster="FlashSampling-en.webp" src="FlashSampling-en.mp4">
+          <a href="FlashSampling-en.mp4">Watch the English video (MP4)</a>
+        </video>
+      </div>
+    </section>
+
     <section id="abstract" class="section content-section">
       <div class="container">
         <h2 class="section-title">Abstract</h2>
