@@ -11,6 +11,7 @@ class ShortNames:
     fused_triton_greedy = "fused-triton-greedy"
     fused_cuda = "fused-cuda"
     fused_topk = "fused-topk"
+    fused_groupmax_topk = "fused-groupmax-topk"
     helion = "helion"
     naive_pt = "naive-pt"
     naive_compiled = "naive-compiled"
@@ -30,6 +31,7 @@ class LongNames:
     fmms_greedy_triton = "FMMS Greedy (Triton)"
     fmms_cuda = "FMMS (CUDA)"
     fmms_topk = "FMMS Top-k (Triton)"
+    fmms_groupmax_topk = "FMMS Top-k/Top-p (Group Max, Triton)"
     fmms_helion = "FMMS (Helion)"
     multinomial_sampling_compiled = "Multinomial Sampling (Compiled)"
     multinomial_sampling_eager = "Multinomial Sampling (Eager)"
@@ -74,6 +76,7 @@ short2long: dict[str, str] = {
     S.fused_triton_greedy: L.fmms_greedy_triton,
     S.fused_cuda: L.fmms_cuda,
     S.fused_topk: L.fmms_topk,
+    S.fused_groupmax_topk: L.fmms_groupmax_topk,
     S.helion: L.fmms_helion,
     S.naive_pt: L.multinomial_sampling_eager,
     S.naive_compiled: L.multinomial_sampling_compiled,
