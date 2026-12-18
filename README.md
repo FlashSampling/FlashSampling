@@ -12,7 +12,7 @@
 It computes logits tile-by-tile on chip, adds Gumbel noise, keeps one maximizer per row and per vocabulary tile, and finishes with a small reduction over tiles.
 In end-to-end vLLM decoding, it reduces time per output token by up to 10% on the models we test.
 
-**Authors**: [Tomas Ruiz](https://tomasruizt.github.io/about.html)\*, Zhen Qin\*, [Yifan Zhang](https://yfz.ai)†, Xuyang Shen, Yiran Zhong, Mengdi Wang†  
+**Authors**: [Tomas Ruiz](https://tomasruizt.github.io/about.html)\*, Zhen Qin\*, [Yifan Zhang](https://yfz.ai)\*†, Xuyang Shen, Yiran Zhong, Mengdi Wang†\
 **Affiliations**: LMU Munich, Princeton University, FlashSampling  
 **Venue**: ICLR 2027  
 **Date**: February 28, 2026 (revised May 6, 2026)
