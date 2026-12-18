@@ -29,6 +29,7 @@ Development notes and lessons learned while building this project.
 ## Writing style (README, blog post, docs)
 
 - Keep author markers in `README.md` and `index.html` in sync with the paper. Leave them out of BibTeX and citation metadata.
+- Both pages link to the ICLR camera-ready paper at `FlashSampling.pdf` in the repository root. After deployment, compare the GitHub Pages download with the committed PDF.
 - Single author project. Never use "we". Prefer "I" + active voice, but use passive voice when it sounds more natural.
 - One sentence per line in prose sections, to make git diffs cleaner.
 - Don't write `torch.compile`-d or `torch.compiled` — say "torch compiled".
